@@ -1,0 +1,80 @@
+/* ===== General Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body Styling ===== */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f4f4;
+  transition: background-color 0.5s ease;
+}
+
+/* ===== Main Container ===== */
+.main {
+  text-align: center;
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Heading ===== */
+.main h1 {
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  color: #333;
+}
+
+/* ===== Button Styling ===== */
+button {
+  padding: 12px 20px;
+  margin: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* ===== Button Colors ===== */
+#red {
+  background-color: #e74c3c;
+}
+#blue {
+  background-color: #3498db;
+}
+#green {
+  background-color: #27ae60;
+}
+#random {
+  background-color: #9b59b6;
+}
+
+/* ===== Button Hover Effects ===== */
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  .main {
+    padding: 25px 30px;
+  }
+  .main h1 {
+    font-size: 1.2rem;
+  }
+  button {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
